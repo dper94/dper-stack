@@ -4,7 +4,7 @@ description: Buenas prácticas de TypeScript. Úsala al leer o editar cualquier 
 paths: ["**/*.ts", "**/*.tsx"]
 ---
 
-# Buenas prácticas de TypeScript (test)
+# Buenas prácticas de TypeScript
 
 Aplica primero la skill de principios **type-system-discipline**.
 
