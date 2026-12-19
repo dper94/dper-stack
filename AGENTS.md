@@ -35,7 +35,7 @@ Nunca debilites las comprobaciones existentes para evitar errores.
 
 - Nunca escribas comentarios en el código fuente, sin excepciones.
 - Todo el código, identificadores, archivos y directorios deben estar en inglés.
-- La comunicación con el usuario y los archivos Markdown deben estar en español, salvo indicación contraria.
+- La comunicación con el usuario, los commits y los archivos Markdown deben estar en español, salvo indicación contraria.
 - El código debe ser suficientemente claro mediante su estructura y nomenclatura, sin depender de comentarios.
 
 ## 5. Seguridad
