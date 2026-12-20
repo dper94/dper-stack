@@ -35,6 +35,9 @@ Considera la seguridad durante todo el desarrollo:
 - **Secretos y comunicaciones:** nunca expongas credenciales, tokens o claves API. Utiliza sistemas seguros de almacenamiento de secretos y HTTPS.
 - **Infraestructura:** aplica rate limiting, restricciones en archivos cargados, manejo seguro de errores y registros que no expongan información sensible.
 - Mantén las dependencias actualizadas y revisa vulnerabilidades conocidas.
+- Utiliza **Betterleaks** para detectar filtraciones de API keys, tokens, credenciales y otros secretos. Ejecuta ambos escaneos:
+  - `betterleaks fs .`
+  - `betterleaks git .`
 
 ## 5. Verificación
 
