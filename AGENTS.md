@@ -25,6 +25,7 @@ Nunca debilites las comprobaciones existentes para evitar errores.
 ## 3. Diseño y calidad del código
 
 - Considera siempre la skill `software-design-principles`.
+- Organiza el código creando una carpeta independiente por cada feature, agrupando dentro sus componentes, lógica y responsabilidades relacionadas.
 - Prioriza simplicidad, legibilidad, consistencia y bajo acoplamiento.
 - Evita dependencias innecesarias.
 - Encapsula servicios externos e infraestructura mediante funciones propias cuando corresponda.
