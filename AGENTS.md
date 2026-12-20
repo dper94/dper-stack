@@ -15,6 +15,7 @@ Nunca debilites las comprobaciones existentes para evitar errores.
 
 ## 2. Diseño y calidad del código
 
+- Usa las skills `software-design-principles` y `type-system-discipline` al diseñar, refactorizar o revisar código.
 - Organiza el código por features. Crea una carpeta independiente cuando una feature requiera múltiples archivos; si puede implementarse adecuadamente en un solo archivo, evita crear una carpeta innecesaria.
 
 ## 3. Comentarios y convenciones
