@@ -7,7 +7,9 @@
 - **TypeScript:** `strict: true`. Evita `any` y conversiones de tipos inseguras.
 - **Kotlin:** activa `allWarningsAsErrors` y, en bibliotecas, `explicitApi()`. Evita `!!`, `Any` y los casts `as` inseguros; usa `sealed` con `when` exhaustivo. Utiliza detekt y ktlint.
 - **Swift:** usa el modo de lenguaje Swift 6, con comprobación completa de concurrencia, y trata las advertencias como errores. Evita `!`, `try!`, `as!` y `Any`; usa `enum` con `switch` exhaustivo. Utiliza SwiftLint y un formateador como `swift-format`.
-- **Otros lenguajes:** aplica las reglas generales con las herramientas equivalentes de su ecosistema.
+- **Otros lenguajes:** aplica mecanismos equivalentes de tipado estricto, linting y formateo.
+
+Nunca debilites las comprobaciones existentes para evitar errores.
 
 ## 2. Diseño y calidad del código
 
